@@ -31,7 +31,7 @@
 | :--- | :--- | :--- |
 | [**DeepFocus**](https://github.com/azadevs/DeepFocus) | Pomodoro & productivity app with gamification & analytics | Kotlin, Compose, Clean Architecture, Hilt, Room |
 | [**QuickQR**](https://github.com/azadevs/QuickQR) | Real-time QR scanner & generator | Kotlin, Compose, CameraX, Koin, MVVM |
-| [**Unitix**](https://github.com/azadevs/Unitix) | Fast offline unit converter with smart formatting | Kotlin, Compose, Material 3, DataStore |
+| [**NewsWave**](https://github.com/azadevs/NewsWave) | Real-time news app with search, offline bookmarks & sharing | Kotlin, MVVM, Retrofit, Room, Hilt |
 | [**Xchange**](https://github.com/azadevs/Xchange) | Multi-language currency converter with offline cache | Kotlin, MVVM, Retrofit, Room, Hilt |
 | [**Movieic**](https://github.com/azadevs/Movieic) | Movie explorer with trailers, Paging 3 & bookmarks | Kotlin, MVVM, Paging 3, Room, Hilt |
 
