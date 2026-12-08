@@ -1,39 +1,42 @@
-<h2> 👨🏻‍💻 &nbsp;A Little Bit About Me and My Interests</h2>
+# Hey there, I'm Azamat Kalmurzaev 👋
 
-```yaml
-# Hey there, I'm Azamat Kalmurzaev! 👋
+**Android Developer** based in **Nukus, Karakalpakstan**, focused on building clean, scalable, and user-centric mobile applications using **Kotlin**, **Jetpack Compose**, and **Modern Android Development (MAD)** practices.
 
-🌍 **Located in:**
-  Nukus, Karakalpakstan
+---
 
-👨‍💻 **Education:**
-- Self-Taught Developer
-- Bachelor's in Software Engineering
+### 👨🏻‍💻 About Me
+- 💼 **Role:** Android Developer at CodingTech
+- 🎓 **Education:** Bachelor's in Software Engineering & Self-Taught Developer
+- 🔭 **Focus Areas:** Clean Architecture, Jetpack Compose, Material 3, Offline-First Apps, CameraX & ML Kit
+- 🌱 **Currently Exploring:** Kotlin Multiplatform (KMP), Compose Multiplatform, Performance Optimization & Testing
+- 🎮 **Interests:** Gaming, Football, Reading
 
-💼 **Current Job:**
-- Android developer at CodingTech
+---
 
-🚀 **Fields of Interests:**
-- Mobile Development
-
-📚 **Currently Learning:**
-- Jetpack Compose
-
-🎮 **Hobbies:**
-- Gaming
-- Football
-- Reading
-
-```
----  
-
-<img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="420" height="320" />
-
-<h2> 🛠️ &nbsp;**Languages and Tools:**</h2>
+### 🛠 Tech Stack & Tools
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="android" width="60" height="60" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" alt="intellijidea" width="60" height="60" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="cpluspluse" width="60" height="60" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="java" width="60" height="60" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="kotlin" width="60" height="60" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="firebase" width="60" height="60" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="60" height="60" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" alt="IntelliJ IDEA" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="48" height="48" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</p> 
+---
+
+### 🚀 Featured Projects
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**DeepFocus**](https://github.com/azadevs/DeepFocus) | Pomodoro & productivity app with gamification & analytics | Kotlin, Compose, Clean Architecture, Hilt, Room |
+| [**QuickQR**](https://github.com/azadevs/QuickQR) | Real-time QR scanner & generator | Kotlin, Compose, CameraX, Koin, MVVM |
+| [**Unitix**](https://github.com/azadevs/Unitix) | Fast offline unit converter with smart formatting | Kotlin, Compose, Material 3, DataStore |
+| [**Xchange**](https://github.com/azadevs/Xchange) | Multi-language currency converter with offline cache | Kotlin, MVVM, Retrofit, Room, Hilt |
+| [**Movieic**](https://github.com/azadevs/Movieic) | Movie explorer with trailers, Paging 3 & bookmarks | Kotlin, MVVM, Paging 3, Room, Hilt |
+
+---
+
+### 📫 Connect with Me
+- **GitHub:** [@azadevs](https://github.com/azadevs)
+- **Pages:** [azadevs.github.io](https://azadevs.github.io)
