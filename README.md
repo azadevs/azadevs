@@ -38,5 +38,7 @@
 ---
 
 ### 📫 Connect with Me
+- **Telegram:** [@azadevs](https://t.me/azadevs)
+- **LinkedIn:** [linkedin.com/in/azadevs](https://www.linkedin.com/in/azadevs)
+- **Email:** [azadevs.contact@gmail.com](mailto:azadevs.contact@gmail.com)
 - **GitHub:** [@azadevs](https://github.com/azadevs)
-- **Pages:** [azadevs.github.io](https://azadevs.github.io)
